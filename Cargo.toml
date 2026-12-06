@@ -1,0 +1,20 @@
+[package]
+name = "calc-pasarelas-co"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.75"
+description = "Calculadora de costos de pasarelas de pago (comisión, IVA, retenciones, cuotas) para tiendas en Colombia. Sin dependencias."
+license = "MIT"
+readme = "README.md"
+keywords = ["pagos", "colombia", "comisiones", "ecommerce", "calculadora"]
+categories = ["command-line-utilities", "finance"]
+
+[lib]
+name = "calc_pasarelas"
+path = "src/lib.rs"
+
+[[bin]]
+name = "calc-pasarelas"
+path = "src/main.rs"
+
+[dependencies]

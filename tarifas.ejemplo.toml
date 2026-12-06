@@ -1,0 +1,31 @@
+# TARIFAS DE EJEMPLO. Reemplace estos valores por los de SU cuenta antes de decidir precios.
+# Copie este archivo como tarifas.toml (o use --config ruta) y edite.
+# Todos los valores van SIN IVA, tal como los muestra la pantalla de la plataforma.
+iva = 0.19
+
+[pasarela_7dias]
+descripcion = "Ejemplo: porcentaje + fijo con el dinero disponible a 7 días"
+pct = 2.99
+fijo = 800
+retencion = 1.914     # solo si su caso tiene retenciones sobre el cobro (ej. tarjeta); 0 si no
+redondear = true      # el simulador de esta pasarela redondea a 2 decimales el % con IVA
+cuotas_6 = 8.5
+cuotas_12 = 15.5
+
+[pasarela_instante]
+descripcion = "Ejemplo: dinero disponible al instante"
+pct = 3.29
+fijo = 800
+retencion = 1.914
+redondear = true
+
+[pasarela_sin_retencion]
+descripcion = "Ejemplo: medio sin retenciones (transferencia bancaria)"
+pct = 2.99
+fijo = 800
+redondear = true
+
+[credito_30dias]
+descripcion = "Ejemplo: financiación al cliente; porcentaje sobre el TOTAL que paga el cliente, sin fijo"
+pct = 6.5
+fijo = 0
